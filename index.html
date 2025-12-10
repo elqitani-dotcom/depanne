@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dépanne — PC • Logiciel • Smartphone</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f5f5f5;
+      color:#222;
+    }
+    header{
+      background:#111;
+      color:#fff;
+      padding:15px 20px;
+    }
+    header h1{margin:0}
+    section{padding:20px}
+    .box{
+      background:#fff;
+      padding:15px;
+      margin-bottom:15px;
+      border-radius:8px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    }
+    ul{margin-left:20px}
+    label{font-weight:bold}
+    input, select, textarea{
+      width:100%;
+      padding:8px;
+      margin-top:5px;
+      margin-bottom:10px;
+      border-radius:6px;
+      border:1px solid #ccc;
+    }
+    button{
+      background:#111;
+      color:#fff;
+      border:none;
+      padding:10px 18px;
+      border-radius:8px;
+      cursor:pointer;
+    }
+    footer{
+      text-align:center;
+      font-size:13px;
+      color:#666;
+      padding:15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Dépanne</h1>
+  <p>Dépannage PC • Logiciel • Smartphone</p>
+</header>
+
+<section>
+
+  <div class="box">
+    <h2>💻 Problèmes PC / Laptop</h2>
+    <ul>
+      <li>PC ما كيشعلش</li>
+      <li>بطء وتهنيگ</li>
+      <li>مشكل الشاشة</li>
+      <li>تبديل SSD / RAM</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>🧠 Problèmes Logiciel</h2>
+    <ul>
+      <li>Windows / macOS مشاكل</li>
+      <li>فيروسات</li>
+      <li>برامج ما كتحلش</li>
+      <li>إسترجاع البيانات</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>📱 Problèmes Smartphone</h2>
+    <ul>
+      <li>الشاشة مشقوقة</li>
+      <li>الهاتف ما كيشعلش</li>
+      <li>البطارية ضعيفة</li>
+      <li>مشكل الشحن</li>
+      <li>التطبيقات كتطيح</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>📩 وصف المشكل</h2>
+
+    <form>
+      <label>الاسم</label>
+      <input type="text" placeholder="سميتك">
+
+      <label>رقم الهاتف / واتساب</label>
+      <input type="text" placeholder="+212...">
+
+      <label>نوع الجهاز</label>
+      <select>
+        <option>PC</option>
+        <option>Laptop</option>
+        <option>Smartphone</option>
+        <option>Tablet</option>
+      </select>
+
+      <label>وصف المشكل</label>
+      <textarea placeholder="شرح المشكل بالتفصيل"></textarea>
+
+      <label>صور المشكل</label>
+      <input type="file" multiple>
+
+      <button type="button" onclick="alert('تم إرسال الطلب ✅')">إرسال</button>
+    </form>
+  </div>
+
+</section>
+
+<footer>
+  © 2025 — Dépanne | Support Informatique
+</footer>
+
+</body>
+</html>
